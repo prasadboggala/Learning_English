@@ -11,9 +11,10 @@ Let's just make the most of it!
 
 ----
 Can you put me on standby for the earlier flight?
+
 to put someone on standby = to add them to a waiting list for a seat on a flight.
 ------
-I'm going to miss my connection if we don't board soom.
+I'm going to miss my connection if we don't board soon.
 
 a connection = the next flight you have to catch
 
@@ -21,7 +22,7 @@ to board = to get on the plane
 
 --------
 
-I've been stuck at this gate since five this monring
+I've been stuck at this gate since five this morning
 
 to be stuck somewhere = to be unable to leave
 
@@ -36,16 +37,16 @@ TO BAIL ON SOMEONE = TO CANCLE PLANS WITH THEM AT THE LAST MINUTE
 
 -----
 
-SORRY, BUT I HAVE TO TAKE A RAIN CHECK.WORK IS CRAZY TODAY!
+SORRY, BUT I HAVE TO TAKE A RAIN CHECK. WORK IS CRAZY TODAY!
 
 TO TAKE A RAIN CHECK = TO POSTPONE AN INVITATION UNTIL ANOTHER TIME
 
 -------
 
-HE FLAKES EVERY SIBLE TIME.
+HE FLAKES EVERY SINGLE TIME.
 
 HE'S FLAKY (HE FLAKES A LOT)
-TO FLAKE = TO BREAK/ CANCEL A PLAN YOU ALREADY AGREED DO.
+TO FLAKE = TO BREAK/ CANCEL A PLAN YOU ALREADY AGREED TO.
 
 ----------
 
