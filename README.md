@@ -65,10 +65,12 @@ WHEN YOU FLAKE ME, THAT STINGS.
 
 ---------  
 
-WHE WORK PILES UP 
+WHEN WORK PILES UP 
 
 I'M COMPLETELY SWAMPED UNTIL THURSDAY.
+
 I'M COMPLETELY SWAMPED UNTIL PROJECT FINISHESH.
+
 AH I'M COMPLETED SWAMPED AT HOME.
 
 TO BE SWAMPED = TO HAVE FAR MORE WORK THAN YOU CAN HANDLE
@@ -82,56 +84,71 @@ TO GET AWAY FROM SOMEONE TO SLIP OUT OF THEIR CONTROL WITHOUT THEM NOTICING
 ----------
 
 
-LET ME CARVE OUT AN HOUR TOMORROW FOR OUT CONVERSATION.
+Let me carve out an hour tomorrow for our conversation.
 
-TO CARVE OUT TIME = TO DELIVERATELY SET TIME ASIDE.
+TO CARVE OUT TIME = TO DELIBERATELY SET TIME ASIDE.
 
 ----
 
-I WANT TO CLEAR MY PLATE BEFORE I TAKE ANYTHING ELSE ON.
+I want to clear my plate before I take anything else on.
 
 CLEAR YOU PLATE BEFORE ACCEPTING ANY NEW PROJECT
 
-TO CLEAR YOUR PLAN = TO FINISH WHAT YOU ALREADY HAVE
+TO CLEAR YOUR PLATE = TO FINISH WHAT YOU ALREADY HAVE
 
 TO TAKE ON = TO ACCEPT NEW WORK
 
 -------
 
-I'LL LOOP YOU IN ONCE THE BUDGET'S APPROVED.
-PLEASE KEEP ME IN THE LOOP
+I'll loop you in once the budget's approved.
+
+Please keep me in the loop.
+
 
 TO LOOP SOMEONE IN = TO ADD THEM TO A CONVERSATION OR AN EMAIL CHAIN
-
 
 -------------
 
 WHEN A BILL IS HIGHER THAN YOU EXPECTED
 
-THEY TACKED ON A FEE NOBODY TOLD ME ABOUT. WHAT A RIP OF
 
-THEY TACKED ON AN EXTRA FEE WHEN I BOUGHT A LIST. HOW SNEEKY.
 
-TO TAKE SOMETHING ON = ADD AN EXTRA CHARGE AT THEM END.
+They tacked on an extra fee when I bought a list. How sneaky!
+
+• Casual: "How sneaky of them to tack on an extra fee when I bought a list!"
+• Connected with a dash: "They tacked on an extra fee when I bought a list—how sneaky."
+
+
+TO TAKE SOMETHING ON = ADD AN EXTRA CHARGE AT THE END.
 
 ---
-THAT'S GOING TO SET ME BACK A FEW HUNDRED DOLLARS.
 
-THAT UNEXPECTED FEE SET ME BACK TWENTY DOLLARS. IT'S A RIP OFF.
+That's going to set me back a few hundred dollars.
+
+• Cause and effect (and): "They tacked on a fee nobody told me about, and that's going to set me back a few hundred dollars."
+• Result (so): "What a rip-off—that's going to set me back a few hundred dollars."
+
+That unexpected fee set me back twenty dollars. It's a rip-off!
 
 TO SET SOMEONE BACK = TO COST THEM A LARGET AMOUNT.
 
 ---
 
-THERE'S GOT TO BE A MIX-UP. I NEVER SIGNED UP FOR THAT PLAN.
+There's got to be a mix-up. I never signed up for that plan."
 
-THAT'S GONNA COST ME AN ARM AND A LEG
+• Cause/Reason (because): "There's got to be a mix-up because I never signed up for that plan."
+• Connected with a dash: "There's got to be a mix-up—I never signed up for that plan."
+
+
+That's going to cost me an arm and a leg!
 
 A MIX-UP = A MISTAKE CAUSED BY CONFUSION
 
 ------
 
-THIS IS WAY MORE THAN I BUDGETED FOR.
+This is way more than I budgeted for.
+• Cause and effect (and): "There's got to be a mix-up because I never signed up for that plan, and this is way more than I budgeted for."
+• Connected with a dash: "They tacked on an unexpected fee—this is way more than I budgeted for."
 
 TO BUDGET FOR SOMETHING = TO PLAN TO SPEND A SET AMOUNT ON IT.
 
@@ -140,29 +157,40 @@ TO BUDGET FOR SOMETHING = TO PLAN TO SPEND A SET AMOUNT ON IT.
 
 AT THE GROCERY STORE CHECKOUT
 
-YOU CAN GO AHEAD OF ME. YOU ONLY HAVE A FEW ITEMS.
+You can go ahead of me. You only have a few items.
+
+• Reason (since or because): "You can go ahead of me since you only have a few items."
+• Casual: "Go ahead of me—you only have a few items!"
+
 
 TO GO AHEAD OF SOMEONE = TO TAKE THE PLACE IN FRONT OF THEM IN LINE.
 
 -----------------
 
 
-THEY'RE OUT OF THE BRAND I USERALLY GET.
+They're out of the brand I usually get.
+
+• Result (so): "They're out of the brand I usually get, so I'm going to try something else."
+• Contrast (but): "They're out of the brand I usually get, but the store brand looks just as good."
+
 
 TO BE OUT OF SOMETHING = TO HAVE NONE LEFT IN STOCK
 
 ---
 
-I MUST HAVE LEFT MY LOYALTY CARD AT HOME.
+I must have left my loyalty card at home.
+
+• Result (so): "I must have left my loyalty card at home, so I'll give them my phone number instead."
+• Contrast (but): "I must have left my loyalty card at home, but I think I have it saved on my phone."
 
 A LOYALTY CARD = A FREE STORE CARD THAT GIVES YOU MEMBER PRICES OR BENEFITS.
 
 ----
 
 
-WHEN THE INTERNET GOES DOWN
+When the internet goes down.
 
-THE WIFI'S BEEN CUTTING OUT ALL MORNING.
+The Wi-Fi's been cutting out all morning.
 
 TO CUT OUT = TO STOP WORKING FOR A MOMENT, AGAIN AND AGAIN
 
@@ -182,6 +210,65 @@ TO PICK UP WHERE YOU LET OFF = TO CONTINUE FROM THE EXACT POINT YOU STOPPED.
 
 LET'S CALL IT A DAY NOW. WE'LL PICK UP WHERE WE LEFT OFF SOON.
 
+
+
+
+
+Meetin customer demands in a timely manner can be a challenge for supply managers
+
+In the Literature Department, we analyse poetry with the help of established theories.
+
+
+
+Can I jump in for a second (sec)? 
+
+I just want to add to that last point before we move on.
+
+we'd (we had) better move things along.
+
+Let's push that to the next meeting.
+
+Let's discuss that later
+
+Let's circle back to that later. (near future )
+
+can you hear me okay?
+
+
+You might be on mute.
+
+Let me share my screen.
+
+Give me a second while I pull that up.
+
+
+let me pull up my calendar 
+
+Just following up on this.
+
+
+
+could you take a look at this when you get a change?
+
+
+We've made solid progress this week.
+
+
+
+clair, let's get a move on
+
+
+Let's = let us 
+get a = getta 
+
+
+just give me a shout when you done
+
+give me =Gimme
+
+Give me a = gimmea
+
+You're = yur
 
 
 
